@@ -3,7 +3,7 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "data_bucket" {
-  bucket = "${var.project_name}-data-bucket"
+  bucket = "${var.project_name}-data-bucket-51797"
 }
 
 resource "aws_iam_role" "lambda_role" {
